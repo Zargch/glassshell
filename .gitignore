@@ -1,0 +1,4 @@
+/target
+*.old
+*.new
+/reinstall-local.ps1
