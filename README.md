@@ -50,6 +50,8 @@ Los dos primeros se pueden cambiar en Ajustes.
 
 GlassShell revisa GitHub una vez al día. Cuando hay versión nueva muestra el número de versión y lo que cambia; puedes actualizar con un clic, saltar esa versión o dejarlo para después. También puedes buscar a mano en Ajustes → **Buscar actualizaciones**.
 
+<p align="center"><img src="docs/update.jpg" width="55%" alt="Ventana de actualización"></p>
+
 ## Compilar
 
 ```powershell
